@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анна Смирнова - Профессиональный Фотограф</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">AS</div>
+            <ul class="nav-links">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#portfolio">Работы</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <button id="theme-toggle" class="theme-btn" title="Переключить тему">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Анна Смирнова</h1>
+                <p class="hero-subtitle">Профессиональный фотограф</p>
+                <p class="hero-description">Создаю эмоциональные и яркие снимки, которые рассказывают вашу историю</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">Смотреть работы</a>
+                    <a href="#contact" class="btn btn-secondary">Связаться</a>
+                </div>
+            </div>
+            <div class="hero-decoration">
+                <div class="floating-shape shape-1"></div>
+                <div class="floating-shape shape-2"></div>
+                <div class="floating-shape shape-3"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Об услугах -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Мои услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Свадебная съёмка</h3>
+                    <p>Запечатляю самые важные моменты вашего дня во всей красе</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Портретная съёмка</h3>
+                    <p>Профессиональные портреты, которые подчёркивают вашу индивидуальность</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Пейзажная фотография</h3>
+                    <p>Красивые пейзажи и природные сцены в лучшем свете</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Коммерческие проекты</h3>
+                    <p>Профессиональная фотография для вашего бизнеса и маркетинга</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Об авторе -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Обо мне</h2>
+                    <p>Привет! Я Анна Смирнова — профессиональный фотограф с 8+ летним опытом работы. Я специализируюсь на создании ярких, эмоциональных и запоминающихся снимков для самых важных моментов вашей жизни.</p>
+                    <div class="skills">
+                        <h3>Мои навыки:</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Цифровая фотография</span>
+                            <span class="skill-tag">Adobe Photoshop</span>
+                            <span class="skill-tag">Lightroom</span>
+                            <span class="skill-tag">Студийное освещение</span>
+                            <span class="skill-tag">Постобработка</span>
+                            <span class="skill-tag">Видеосъёмка</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Завершённых проектов</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Довольных клиентов</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">8+</div>
+                        <div class="stat-label">Лет опыта</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Портфолио</h2>
+            <p class="section-subtitle">Лучшие работы из разных жанров фотографии</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Свадебная фотография">
+                        <div class="portfolio-overlay">
+                            <h3>Свадебная съёмка</h3>
+                            <p>Парк, летний день, 2024</p>
+                            <a href="#" class="btn btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&h=400&fit=crop" alt="Портретная съёмка">
+                        <div class="portfolio-overlay">
+                            <h3>Портретная съёмка</h3>
+                            <p>Студийная съёмка, профессиональное освещение</p>
+                            <a href="#" class="btn btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop" alt="Пейзажная фотография">
+                        <div class="portfolio-overlay">
+                            <h3>Горные пейзажи</h3>
+                            <p>Природа в её лучшем виде</p>
+                            <a href="#" class="btn btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Эвент съёмка">
+                        <div class="portfolio-overlay">
+                            <h3>Коммерческие проекты</h3>
+                            <p>Бренд съёмка и реклама</p>
+                            <a href="#" class="btn btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Fashion съёмка">
+                        <div class="portfolio-overlay">
+                            <h3>Fashion фотография</h3>
+                            <p>Стиль и элегантность</p>
+                            <a href="#" class="btn btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Архитектура">
+                        <div class="portfolio-overlay">
+                            <h3>Архитектура</h3>
+                            <p>Геометрия и композиция</p>
+                            <a href="#" class="btn btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Что говорят клиенты</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Анна создала прекрасные свадебные фотографии. Она улавливает самые нежные моменты с поразительным мастерством!"</p>
+                    <h4>— Екатерина и Сергей</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Профессионал своего дела. Портреты получились очень живыми и выразительными. Спасибо за чудесную работу!"</p>
+                    <h4>— Мария</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Отличное качество, творческий подход и внимание к деталям. Рекомендую Анну всем своим друзьям!"</p>
+                    <h4>— Иван</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Давайте создадим что-то прекрасное</h2>
+            <p class="section-subtitle">Свяжитесь со мной и давайте обсудим ваш проект</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:anna@example.com">anna@example.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <a href="tel:+79876543210">+7 (987) 654-32-10</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Местоположение</h4>
+                            <p>Москва, Россия</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <h3>Следите за мной</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <a href="#contact" class="btn btn-primary btn-large">Заказать фотосессию</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Анна Смирнова. Все права защищены.</p>
+            <p>Сделано с <i class="fas fa-heart"></i> для привлечения клиентов</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

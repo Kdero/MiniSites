@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Репетитор по английскому языку | Елена Смирнова</title>
+    <style>
+        :root {
+            --primary-color: #4a90e2;
+            --secondary-color: #f5f6fa;
+            --text-color: #2c3e50;
+            --accent-color: #e67e22;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--white);
+            scroll-behavior: smooth;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: var(--white);
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            position: relative;
+            z-index: 1;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: var(--accent-color);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(230, 126, 34, 0.4);
+            background-color: #d35400;
+        }
+
+        .btn:active {
+            transform: translateY(-1px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Features / Why Me */
+        .features {
+            background-color: var(--secondary-color);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 10px 10px 0 0;
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .feature-icon img {
+            width: 70px;
+            height: 70px;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover .feature-icon img {
+            transform: scale(1.1) translateY(-3px);
+        }
+
+        /* Pricing / Services */
+        .price-card {
+            border: 2px solid #e1e1e1;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .price-card:hover {
+            border-color: #667eea;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+        }
+
+        .price {
+            font-size: 2rem;
+            color: var(--primary-color);
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        /* Contact Form */
+        .contact-section {
+            background-color: var(--text-color);
+            color: var(--white);
+        }
+
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 15px;
+            border-radius: 5px;
+            border: 2px solid transparent;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(230, 126, 34, 0.1);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .about-grid { grid-template-columns: 1fr; }
+            .profile-img { max-width: 300px; margin: 0 auto; display: block; }
+            .features-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header>
+        <div class="hero-content">
+            <h1>Научу говорить по-английски без страха и зубрежки <span class="badge">7 лет опыта</span></h1>
+            <p class="subtitle">Привет! Я Елена, и я точно знаю, как преодолеть языковой барьер. Работаем только с живым языком — никаких устаревших учебников.</p>
+            <a href="#contact" class="btn">Бесплатный пробный урок</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="container">
+        <div class="about-grid">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" alt="Фото репетитора" class="profile-img">
+            <div>
+                <h2 style="margin-bottom: 20px; color: #667eea;">Немного обо мне</h2>
+                <p style="margin-bottom: 15px;">В 2017 году я уехала в Лондон работать переводчиком. Там поняла одну вещь: школьный английский почти не работает в реальной жизни. Люди говорят совсем не так, как в учебниках.</p>
+                <p style="margin-bottom: 15px;">Когда вернулась, начала преподавать по-другому. Мои ученики смотрят сериалы на английском, переписываются с носителями и не боятся говорить с первого занятия.</p>
+                <p style="margin-bottom: 10px;"><strong>Образование:</strong> МГЛУ, переводчик английского и испанского</p>
+                <p style="margin-bottom: 10px;"><strong>Опыт:</strong> 7 лет преподавания + 2 года в Великобритании</p>
+                <p><strong>Результаты:</strong> 53 ученика сдали IELTS на 6.5+ баллов, средний результат ЕГЭ — 89 баллов</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="features">
+        <div class="container">
+            <h2 style="text-align: center;">Как проходят занятия</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="img/target.svg" alt="Цель"></div>
+                    <h3>Программа под вас</h3>
+                    <p>Собираетесь в эмиграцию? Нужен английский для работы? Или просто хотите понимать песни? Подберу материалы именно под вашу цель.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="img/laptop.svg" alt="Онлайн"></div>
+                    <h3>Занимаемся онлайн</h3>
+                    <p>Никуда ехать не нужно. Созваниваемся в Zoom, работаем на интерактивной доске. Все материалы потом отправляю вам в Telegram.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="img/management.svg" alt="Практика"></div>
+                    <h3>Больше практики</h3>
+                    <p>Меньше теории, больше разговоров. Обсуждаем новости, мемы, сериалы — всё то, что интересно вам. Говорить начнете уже на первом уроке.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="container">
+        <h2 style="text-align: center; margin-bottom: 40px;">Сколько стоят занятия</h2>
+        <div class="features-grid">
+            <div class="price-card">
+                <h3>Первое занятие</h3>
+                <div class="price">Бесплатно</div>
+                <p style="margin-bottom: 10px;">30 минут</p>
+                <p style="font-size: 0.95rem; color: #666;">Познакомимся, проверю ваш уровень, расскажу как будем работать</p>
+            </div>
+            <div class="price-card">
+                <h3>Разовый урок</h3>
+                <div class="price">1 500 ₽</div>
+                <p style="margin-bottom: 10px;">60 минут</p>
+                <p style="font-size: 0.95rem; color: #666;">Подойдет, если нужно подготовиться к собеседованию или разобрать конкретную тему</p>
+            </div>
+            <div class="price-card" style="border-color: #667eea; background: linear-gradient(135deg, #f8f9ff, #fff);">
+                <h3>Абонемент <span class="badge">Выгодно</span></h3>
+                <div class="price">9 600 ₽</div>
+                <p style="margin-bottom: 10px;">8 уроков по 1200₽</p>
+                <p style="font-size: 0.95rem; color: #666;">Две недели занятий — проработаем всё системно. Плюс чат со мной в Telegram и проверка домашки</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="features" style="background-color: var(--white);">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;">Что говорят ученики</h2>
+            <div style="display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                <div style="background: linear-gradient(135deg, #f9f9f9, #fff); padding: 25px; border-radius: 12px; border-left: 4px solid #667eea; box-shadow: 0 3px 10px rgba(0,0,0,0.05);">
+                    <p style="line-height: 1.7; margin-bottom: 15px;">Занимались полгода, я вообще с нуля начинала. Сейчас спокойно общаюсь в рабочих чатах на английском и даже провожу презентации. Елена объясняет всё простым языком, без заумных терминов.</p>
+                    <p style="font-weight: bold; color: #667eea;">Анна, менеджер проектов</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #f9f9f9, #fff); padding: 25px; border-radius: 12px; border-left: 4px solid #667eea; box-shadow: 0 3px 10px rgba(0,0,0,0.05);">
+                    <p style="line-height: 1.7; margin-bottom: 15px;">Готовился к ЕГЭ, в итоге получил 92 балла. Больше всего понравилось, что разбирали не только тесты, но и смотрели ютуб на английском, обсуждали мемы. Было реально интересно!</p>
+                    <p style="font-weight: bold; color: #667eea;">Дмитрий, 11 класс</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #f9f9f9, #fff); padding: 25px; border-radius: 12px; border-left: 4px solid #667eea; box-shadow: 0 3px 10px rgba(0,0,0,0.05);">
+                    <p style="line-height: 1.7; margin-bottom: 15px;">Сдала IELTS на 7.0 с первого раза. Елена научила меня не бояться говорить и думать на английском сразу, без перевода в голове. Очень рекомендую!</p>
+                    <p style="font-weight: bold; color: #667eea;">Ксения, врач</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="contact-section">
+        <div class="container" style="text-align: center;">
+            <h2 style="margin-bottom: 20px;">Давайте начнем!</h2>
+            <p style="margin-bottom: 30px; opacity: 0.8;">Оставьте контакт, и я напишу вам в течение дня. Или сразу пишите в мессенджеры — отвечаю быстро 😊</p>
+            
+            <form action="https://formspree.io/f/xyzxyzxy" method="POST">
+                <input type="text" name="name" placeholder="Как вас зовут?" required>
+                <input type="text" name="contact" placeholder="Телефон, Telegram или Instagran*" required>
+                <textarea name="message" placeholder="Расскажите, зачем вам английский (необязательно)" rows="3" style="resize: vertical;"></textarea>
+                <button type="submit" class="btn" style="border: none; width: 100%;">Записаться на бесплатный урок</button>
+            </form>
+            
+            <div style="margin-top: 40px;">
+                <p style="margin-bottom: 20px;">Или пишите напрямую:</p>
+                <div class="social-links">
+                    <a href="https://wa.me/79161234567" target="_blank" style="color: white; text-decoration: none;">📱 WhasApp*</a>
+                    <a href="https://t.me/elena_english_tutor" target="_blank" style="color: white; text-decoration: none;">✈️ Telegram</a>
+                    <a href="https://instagram.com/elena.english" target="_blank" style="color: white; text-decoration: none;">📷 Instagran*</a>
+                </div>
+                <p style="margin-top: 25px; font-size: 0.9rem; opacity: 0.7;">Телефон: +7 (916) 123-45-67</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Елена Смирнова. Репетитор по английскому языку.</p>
+    </footer>
+
+</body>
+</html>
